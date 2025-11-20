@@ -1,0 +1,28 @@
+import java.util.Scanner;
+
+public class TemperatureCheck {
+    public static void main(String[] args) {
+
+        Scanner scanner = new Scanner(System.in);
+
+        // Input temperature
+        System.out.print("Enter temperature in Celsius: ");
+        double temp = scanner.nextDouble();
+
+        // Conditions
+        if (temp < 0) {
+            System.out.println("It's freezing!");
+        } else if (temp >= 0 && temp <= 20) {
+            System.out.println("It's cold outside.");
+        } else if (temp > 20 && temp <= 30) {
+            System.out.println("The weather is normal.");
+        } else if (temp > 30 && temp <= 40) {
+            System.out.println("It's hot!");
+        } else {
+            System.out.println("It's extremely hot!");
+        }
+
+        scanner.close();
+    }
+}
+
